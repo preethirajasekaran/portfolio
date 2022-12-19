@@ -1,5 +1,5 @@
 
-## About me {.tabset .tabset-pills}
+## About me {.tabset .tabset-pills .tabset-fade}
 
 ### In brief
 
@@ -68,3 +68,5 @@ Additional courses:
 1.  Intelligent Agents
 2.  Mathematics and Statistics for Biologists 
 3.  Remote Sensing and GIS 
+
+## {-}
