@@ -11,26 +11,40 @@
 
 
 
-<title>research.utf8</title>
+<title>Research</title>
 
-<script src="site_libs/jquery-1.11.3/jquery.min.js"></script>
+<script src="site_libs/header-attrs-2.17/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <link href="site_libs/bootstrap-3.3.5/css/united.min.css" rel="stylesheet" />
 <script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
 <script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
 <script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
 <script src="site_libs/navigation-1.1/tabsets.js"></script>
 <link href="site_libs/highlightjs-9.12.0/textmate.css" rel="stylesheet" />
 <script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
 <link href="site_libs/font-awesome-5.1.0/css/all.css" rel="stylesheet" />
 <link href="site_libs/font-awesome-5.1.0/css/v4-shims.css" rel="stylesheet" />
 
-<style type="text/css">code{white-space: pre;}</style>
 <style type="text/css">
-  pre:not([class]) {
-    background-color: white;
-  }
-</style>
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
 <script type="text/javascript">
 if (window.hljs) {
   hljs.configure({languages: []});
@@ -43,32 +57,8 @@ if (window.hljs) {
 
 
 
-<style type="text/css">
-h1 {
-  font-size: 34px;
-}
-h1.title {
-  font-size: 38px;
-}
-h2 {
-  font-size: 30px;
-}
-h3 {
-  font-size: 24px;
-}
-h4 {
-  font-size: 18px;
-}
-h5 {
-  font-size: 16px;
-}
-h6 {
-  font-size: 12px;
-}
-.table th:not([align]) {
-  text-align: left;
-}
-</style>
+
+
 
 
 
@@ -78,10 +68,6 @@ h6 {
   max-width: 940px;
   margin-left: auto;
   margin-right: auto;
-}
-code {
-  color: inherit;
-  background-color: rgba(0, 0, 0, 0.04);
 }
 img {
   max-width:100%;
@@ -98,40 +84,16 @@ button.code-folding-btn:focus {
 summary {
   display: list-item;
 }
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
 </style>
 
 
 <style type="text/css">
-/* padding for bootstrap navbar */
-body {
-  padding-top: 51px;
-  padding-bottom: 40px;
-}
-/* offset scroll position for anchor links (for fixed navbar)  */
-.section h1 {
-  padding-top: 56px;
-  margin-top: -56px;
-}
-.section h2 {
-  padding-top: 56px;
-  margin-top: -56px;
-}
-.section h3 {
-  padding-top: 56px;
-  margin-top: -56px;
-}
-.section h4 {
-  padding-top: 56px;
-  margin-top: -56px;
-}
-.section h5 {
-  padding-top: 56px;
-  margin-top: -56px;
-}
-.section h6 {
-  padding-top: 56px;
-  margin-top: -56px;
-}
 .dropdown-submenu {
   position: relative;
 }
@@ -159,7 +121,7 @@ body {
   margin-right: -10px;
 }
 .dropdown-submenu:hover>a:after {
-  border-left-color: #ffffff;
+  border-left-color: #adb5bd;
 }
 .dropdown-submenu.pull-left {
   float: none;
@@ -171,7 +133,7 @@ body {
 }
 </style>
 
-<script>
+<script type="text/javascript">
 // manage active state of menu based on current page
 $(document).ready(function () {
   // active menu anchor
@@ -181,11 +143,28 @@ $(document).ready(function () {
     href = "index.html";
   var menuAnchor = $('a[href="' + href + '"]');
 
-  // mark it active
-  menuAnchor.parent().addClass('active');
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
 
-  // if it's got a parent navbar menu mark it active as well
-  menuAnchor.closest('li.dropdown').addClass('active');
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
 });
 </script>
 
@@ -197,13 +176,12 @@ $(document).ready(function () {
   max-height: 500px;
   min-height: 44px;
   overflow-y: auto;
-  background: white;
   border: 1px solid #ddd;
   border-radius: 4px;
 }
 
-.tabset-dropdown > .nav-tabs > li.active:before {
-  content: "";
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
   font-family: 'Glyphicons Halflings';
   display: inline-block;
   padding: 10px;
@@ -211,16 +189,9 @@ $(document).ready(function () {
 }
 
 .tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
-  content: "&#xe258;";
-  border: none;
-}
-
-.tabset-dropdown > .nav-tabs.nav-tabs-open:before {
-  content: "";
+  content: "\e258";
   font-family: 'Glyphicons Halflings';
-  display: inline-block;
-  padding: 10px;
-  border-right: 1px solid #ddd;
+  border: none;
 }
 
 .tabset-dropdown > .nav-tabs > li.active {
@@ -264,7 +235,7 @@ $(document).ready(function () {
 <div class="navbar navbar-default  navbar-fixed-top" role="navigation">
   <div class="container">
     <div class="navbar-header">
-      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
@@ -282,35 +253,35 @@ $(document).ready(function () {
 </li>
 <li>
   <a href="research.html">
-    <span class="fa fa fa fa-line-chart"></span>
+    <span class="fa fa-line-chart"></span>
      
     Previous work
   </a>
 </li>
 <li>
   <a href="publications.html">
-    <span class="fas fa fas fa-file-alt"></span>
+    <span class="fas fa-file-alt"></span>
      
     Publications
   </a>
 </li>
 <li>
   <a href="honors.html">
-    <span class="fas fa fas fa-trophy"></span>
+    <span class="fas fa-trophy"></span>
      
     Honors
   </a>
 </li>
 <li>
   <a href="cocurricular.html">
-    <span class="fa fa fa fa-handshake-o"></span>
+    <span class="fa fa-handshake-o"></span>
      
     Co-curricular Activities
   </a>
 </li>
 <li>
   <a href="testimonials.html">
-    <span class="fa fa fa fa-address-card"></span>
+    <span class="fa fa-address-card"></span>
      
     Testimonials
   </a>
@@ -337,53 +308,119 @@ $(document).ready(function () {
   </div><!--/.container -->
 </div><!--/.navbar -->
 
-<div class="fluid-row" id="header">
+<div id="header">
 
 
 
+<h1 class="title toc-ignore">Research</h1>
 
 </div>
 
 
-<div id="research-experience" class="section level2 tabset tabset-pills">
-<h2>Research Experience</h2>
+<div id="research-experience"
+class="section level2 tabset tabset-pills">
+<h2 class="tabset tabset-pills">Research Experience</h2>
 <div id="blackbucks" class="section level3">
 <h3>Blackbucks</h3>
-<div id="conspecific-cueing-drives-mating-success-patterns-on-the-blackbuck-leks" class="section level4">
-<h4>Conspecific cueing drives mating success patterns on the blackbuck leks</h4>
-<p>I worked as a research assistant in the Indian Institute of Science’s <a href="http://ces.iisc.ac.in/new/">Centre for Ecological Sciences</a> before starting my PhD.</p>
-<p>I worked with <a href="https://teelabiisc.wordpress.com/">Professor Vishwesha Guttal</a> in the Theoretical Ecology and Evolution Lab under the guidance of <a href="https://sites.google.com/view/akanksha-rathore/">Akanksha Rathore</a> on lekking dynamics of Blackbuck (<em>Antilope cervicapra</em>).</p>
-<p><em>Blackbuck are majestic horned ungulates, endemic to the Indian subcontinent, found primarily in plains, scrubs and grasslands. Territorial blackbuck males display an array of social behaviours - the most of puzzling of which is the lek-mating system. In this system an aggregation of males defend small clustered territories, usually devoid of resources and females visit the lek with the sole purpose of finding a male.</em></p>
-<p><em>The main motivation for our study comes from understanding what behavioural aspects may be necessary to maintain lekking behaviour, so that one can develop indices and take conservation measures to ensure that this rare behaviour continues to be preserved in these populations.</em></p>
-<p><em>To address this question, we take a behavioural ecological approach. Traditionally, male-male competition has received more attention as a factor driving sexual selection within leks owing to the ease of observation. However, the role of female-choice in this scenario has been largely neglected. How females select males and whether they copy the choice made by other females can impact the evolution of sexually selected traits in males.</em></p>
-<p><em>In this study, using high-resolution aerial videos, we not only look at female movement with respect to each other but also with respect to male activity patterns.</em></p>
-<p>For a succinct summary, check out this <a href="https://drive.google.com/file/d/1ukgiJ3K3rVHBdUO5nJawrhqMDP8c2L2E/view">poster</a>.</p>
+<div
+id="conspecific-cueing-drives-mating-success-patterns-on-the-blackbuck-leks"
+class="section level4">
+<h4>Conspecific cueing drives mating success patterns on the blackbuck
+leks</h4>
+<p>I worked as a research assistant in the Indian Institute of Science’s
+<a href="http://ces.iisc.ac.in/new/">Centre for Ecological Sciences</a>
+before starting my PhD.</p>
+<p>I worked with <a href="https://teelabiisc.wordpress.com/">Professor
+Vishwesha Guttal</a> in the Theoretical Ecology and Evolution Lab under
+the guidance of <a
+href="https://sites.google.com/view/akanksha-rathore/">Akanksha
+Rathore</a> on lekking dynamics of Blackbuck (<em>Antilope
+cervicapra</em>).</p>
+<p><em>Blackbuck are majestic horned ungulates, endemic to the Indian
+subcontinent, found primarily in plains, scrubs and grasslands.
+Territorial blackbuck males display an array of social behaviours - the
+most of puzzling of which is the lek-mating system. In this system an
+aggregation of males defend small clustered territories, usually devoid
+of resources and females visit the lek with the sole purpose of finding
+a male.</em></p>
+<p><em>The main motivation for our study comes from understanding what
+behavioural aspects may be necessary to maintain lekking behaviour, so
+that one can develop indices and take conservation measures to ensure
+that this rare behaviour continues to be preserved in these
+populations.</em></p>
+<p><em>To address this question, we take a behavioural ecological
+approach. Traditionally, male-male competition has received more
+attention as a factor driving sexual selection within leks owing to the
+ease of observation. However, the role of female-choice in this scenario
+has been largely neglected. How females select males and whether they
+copy the choice made by other females can impact the evolution of
+sexually selected traits in males.</em></p>
+<p><em>In this study, using high-resolution aerial videos, we not only
+look at female movement with respect to each other but also with respect
+to male activity patterns.</em></p>
+<p>For a succinct summary, check out this <a
+href="https://drive.google.com/file/d/1ukgiJ3K3rVHBdUO5nJawrhqMDP8c2L2E/view">poster</a>.</p>
 </div>
 </div>
 <div id="mistletoes" class="section level3">
 <h3>Mistletoes</h3>
-<div id="factors-affecting-prevalence-of-dendrophthoe-falcata-loranthaceae-in-a-secondary-tropical-dry-evergreen-forest-in-india" class="section level4">
-<h4>Factors Affecting Prevalence of <em>Dendrophthoe falcata</em> (Loranthaceae) in a Secondary Tropical Dry Evergreen Forest in India</h4>
-<p>I did my Masters in Ecology and Environmental Sciences from Pondicherry University. My Masters dissertation was on studying the Factors Affecting Prevalence of <em>Dendrophthoe falcata</em> (Loranthaceae) in a Secondary TDEF in Auroville, Pondicherry. I was advised by <a href="http://www.pondiuni.edu.in/profile/dr-n-parthasarathy">Professor N Parthasarathy</a>.</p>
+<div
+id="factors-affecting-prevalence-of-dendrophthoe-falcata-loranthaceae-in-a-secondary-tropical-dry-evergreen-forest-in-india"
+class="section level4">
+<h4>Factors Affecting Prevalence of <em>Dendrophthoe falcata</em>
+(Loranthaceae) in a Secondary Tropical Dry Evergreen Forest in
+India</h4>
+<p>I did my Masters in Ecology and Environmental Sciences from
+Pondicherry University. My Masters dissertation was on studying the
+Factors Affecting Prevalence of <em>Dendrophthoe falcata</em>
+(Loranthaceae) in a Secondary TDEF in Auroville, Pondicherry. I was
+advised by <a
+href="http://www.pondiuni.edu.in/profile/dr-n-parthasarathy">Professor N
+Parthasarathy</a>.</p>
 </div>
 </div>
 <div id="eco-tourism" class="section level3">
 <h3>Eco-tourism</h3>
-<div id="the-growing-ecotourism-venture-in-sathyamangalam-tiger-reserve-a-baseline-study" class="section level4">
-<h4>The growing ecotourism venture in Sathyamangalam Tiger Reserve-A baseline study</h4>
-<p>I worked with <a href="https://keystone-foundation.org/teams/anita/">Dr. Anita Varghese</a> on a project that looked at understanding how the ecotourism venture, that was initiated by the <a href="https://sathytiger.org/">Sathyamangalam Tiger Reserve</a> was instrumental in alleviating the impacts of rampant unregulated tourism.</p>
-<p>My work involved collecting data in the field through interactions with resort owners, hotel managers, employers and localites in this region. We assimilated extensive information on the number, type and kind of efforts that these ventures have taken towards a sustainable tourism service and how it matches up to the expected regulations.</p>
+<div
+id="the-growing-ecotourism-venture-in-sathyamangalam-tiger-reserve-a-baseline-study"
+class="section level4">
+<h4>The growing ecotourism venture in Sathyamangalam Tiger Reserve-A
+baseline study</h4>
+<p>I worked with <a
+href="https://keystone-foundation.org/teams/anita/">Dr. Anita
+Varghese</a> on a project that looked at understanding how the
+ecotourism venture, that was initiated by the <a
+href="https://sathytiger.org/">Sathyamangalam Tiger Reserve</a> was
+instrumental in alleviating the impacts of rampant unregulated
+tourism.</p>
+<p>My work involved collecting data in the field through interactions
+with resort owners, hotel managers, employers and localites in this
+region. We assimilated extensive information on the number, type and
+kind of efforts that these ventures have taken towards a sustainable
+tourism service and how it matches up to the expected regulations.</p>
 </div>
 </div>
 <div id="industry-experience" class="section level3">
 <h3>Industry Experience</h3>
-<p>In my other life, I worked in the capacity of a Software Engineer with Zoho Corporation and Ericsson India Global Services Private Limited on implementing POP and IMAP protocols and postpaid billing module development respectively.</p>
+<p>In my other life, I worked in the capacity of a Software Engineer
+with Zoho Corporation and Ericsson India Global Services Private Limited
+on implementing POP and IMAP protocols and postpaid billing module
+development respectively.</p>
 </div>
 <div id="web-of-things" class="section level3">
 <h3>Web of Things</h3>
-<div id="a-smarter-tollgate-based-on-web-of-things" class="section level4">
+<div id="a-smarter-tollgate-based-on-web-of-things"
+class="section level4">
 <h4>A Smarter Tollgate Based on Web of Things</h4>
-<p>I did my Bachelors in Information Technology from <a href="http://www.ssn.edu.in/">Sri Sivasubramaniya Nadar College of Engineering</a>. My Bachelors dissertation was on simulating a Smarter Toll Gate Based on Web of Things. It was published in IEEE XPlore and presented at IEEE CONECCT 2013 in Bangalore. I was advised by <a href="http://www.ssn.edu.in/?page_id=1658">Professor Vinob Chander</a> and this was a joint project with <a href="https://www.linkedin.com/in/ragavi-pala-janardhan-456b4784/">Ragavi Pala Janardhan</a>.</p>
+<p>I did my Bachelors in Information Technology from <a
+href="http://www.ssn.edu.in/">Sri Sivasubramaniya Nadar College of
+Engineering</a>. My Bachelors dissertation was on simulating a Smarter
+Toll Gate Based on Web of Things. It was published in IEEE XPlore and
+presented at IEEE CONECCT 2013 in Bangalore. I was advised by <a
+href="http://www.ssn.edu.in/?page_id=1658">Professor Vinob Chander</a>
+and this was a joint project with <a
+href="https://www.linkedin.com/in/ragavi-pala-janardhan-456b4784/">Ragavi
+Pala Janardhan</a>.</p>
 </div>
 </div>
 </div>
@@ -397,7 +434,7 @@ $(document).ready(function () {
 
 // add bootstrap table styles to pandoc tables
 function bootstrapStylePandocTables() {
-  $('tr.header').parent('thead').parent('table').addClass('table table-condensed');
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
 }
 $(document).ready(function () {
   bootstrapStylePandocTables();
@@ -415,7 +452,7 @@ $(document).ready(function () {
 
 $(document).ready(function () {
   $('.tabset-dropdown > .nav-tabs > li').click(function () {
-    $(this).parent().toggleClass('nav-tabs-open')
+    $(this).parent().toggleClass('nav-tabs-open');
   });
 });
 </script>
