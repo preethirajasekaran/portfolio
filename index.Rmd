@@ -1,6 +1,3 @@
----
-title: "About Me"
----
 
 ## About me {.tabset .tabset-pills}
 
