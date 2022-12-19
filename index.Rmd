@@ -1,33 +1,71 @@
----
-title: "About me"
----
+## About me {.tabset .tabset-pills}
 
-I am a computer scientist turned ecologist with a interest in behavioural ecology and animal cognition. 
+### In brief
 
-### Currently
+<!--![](photo2.jpg){#id0 .class width=22% height=50%}-->
 
-I am a PhD student in [Kavita Isvaran's](isvaranlab.weebly.com/) lab at the Indian Institute of Science's [Centre for Ecological Sciences](http://ces.iisc.ac.in/new/). I am studying behavioural variation among individuals and plasticity in the lizard - South Indian Rock Agama (*Psammophillus dorsalis*).
+<img src="photo2.jpg" style="width:25%; border:10px solid; margin-right: 20px" align="right"/>
+
+I am a computer scientist turned behavioural ecologist, interested in understanding how behavioural variation arises and can influence decision making in animal conservation regimes. In the fall of 2019 I started my PhD in [Kavita Isvaran's](isvaranlab.weebly.com/) lab at the Indian Institute of Science's [Centre for Ecological Sciences](http://ces.iisc.ac.in/new/).
+
+My work broadly focuses on behavioural variation among and within individuals in populations of animals. My thesis will have 2 facets to it.
+
+1.  Exploring how selection influences the plasticity of behaviour expression in these colourful lizards called the [South Indian Rock Agama](https://en.wikipedia.org/wiki/Peninsular_rock_agama) (*Psammophillus dorsalis*). This would form chapter 1 of my thesis. 
+2.  Meta-analyses linking personality traits and possible factors influencing the maintenance of variation in those traits. The traits in focus are exploration and sociability forming chapters 2 and 3 of my thesis.
+
+For my complete resume, please reach out to me <preethir@iisc.ac.in>.
+
+------------------------------------------------------------------------
+
+My work in supported by the [Prime Minister's Research Fellowship](pmrf.in/) from [MHRD](mhrd.gov.in/), India and Indian Institute of Science, Bengaluru.
+
+![](iisc.png){#id1 .class width="12.5%" height="25%"} ![](pmrf.png){#id2 .class width="25%" height="50%"}
 
 ### Academic Background
 
-I did my Masters in Ecology and Environmental Sciences from Pondicherry University. My Masters dissertation was on studying the Factors Affecting Prevalence of *Dendrophthoe falcata* (Loranthaceae) in a Secondary TDEF in Auroville, Pondicherry. I was advised by [Professor N Parthasarathy](http://www.pondiuni.edu.in/profile/dr-n-parthasarathy).
+I did a B.Tech IT (Bachelor's of Technology in Information Technology) at [SSN College of Engineering](https://www.ssn.edu.in/college-of-engineering/information-technology-department-ssn-institutions/) in Chennai.
 
-I did my Bachelors in Information Technology from [Sri Sivasubramaniya Nadar College of Engineering](http://www.ssn.edu.in/). My Bachelors dissertation was on simulating a Smarter Toll Gate Based on Web of Things. It was published in IEEE XPlore and presented at IEEE CONECCT 2013 in Bangalore. I was advised by [Professor Vinob Chander](http://www.ssn.edu.in/?page_id=1658) and this was a joint project with [Ragavi Pala Janardhan](https://www.linkedin.com/in/ragavi-pala-janardhan-456b4784/).
+Post that, I worked with [Zoho Corporation](https://www.zoho.com/) and [Ericsson India](https://www.ericsson.com/en/about-us/company-facts/ericsson-worldwide/india) for 2 years. I dabbled and spent time teaching and volunteering at [Teach for India](https://www.teachforindia.org), [Bhoomi College](https://bhoomicollege.org/fellowship-programme/fellowship-programme-sustainable-living) and [Ainthinai of Chennai Trekking Club](http://chennaitrekkers.org/activities/ainthinai/).
 
-### Work Experience
+The myriad of experiences led me to pursue a Master's in Ecology and Environmental Sciences at [Pondicherry University](https://www.pondiuni.edu.in/department/department-of-ecology-and-environmental-sciences/).
 
-I worked as a research assistant in the Indian Institute of Science's [Centre for Ecological Sciences](http://ces.iisc.ac.in/new/) before starting my PhD.
+### Current Project
 
-I worked with [Professor Vishwesha Guttal](https://teelabiisc.wordpress.com/) in the Theoretical Ecology and Evolution Lab under the guidance of [Akanksha Rathore](https://sites.google.com/view/akanksha-rathore/) on lekking dynamics of Blackbuck (*Antilope cervicapra*).
+<!-- <img src="agama.jpg" alt="Male agama (Credits: Shreekant Deodhar)" style="width:45%; border:10px solid; margin-right: 20px" align="right"> -->
 
-In my other life, I worked in the capacity of a Software Engineer with Zoho Corporation and Ericsson India Global Services Private Limited on implementing POP and IMAP protocols and postpaid billing module development respectively.
+```{r, out.width='45%', fig.align='center', fig.cap='Male agama (Credits: Shreekant Deodhar)', echo=FALSE}
+knitr::include_graphics('agama.jpg')
+```
 
-### Resume
+This colourful lizard above is the peninsular rock agama. It exhibits characteristic behaviours similar to that of many agamid lizards. Points of interest to the curious eye, would be its ability to change colours dynamically and the size difference between the sexes. On noticing these lizards for longer, one would see stereotypic behaviours directed towards members of its species - with nuanced differences with respect to the sex and age of the audience.
 
-For my complete resume, please reach out to me. 
+These stereotypic behaviours, on study have been proven to have levels of consistency at the individual level. Of the five personality (a measure of this consistency) axes,
 
-<!--click [here](https://drive.google.com/open?id=1eugtdEAlnX-qhvTg077sUm6HDiAzTRls).-->
+1.  Activity
+2.  Aggression
+3.  Exploration-Avoidance
+4.  Boldness-Shyness
+5.  Sociability
 
-### Academic Content Writing
+work has been done on *2* and *4*. The contrast between these 2 traits/behaviours is striking and forms the crux of our question. Boldness (measured using the proxy of Flight Initiation Distance/FID), is predominantly under natural selection i.e. it affects the survival of the organism. Aggression (measured using the proxy of body movements and encounters), are predominantly under sexual selection, as they are expressed in the context of mate choice and male-male competition - both of which contribute indirectly to the mates you acquire and the viability of your offspring.
 
-I have worked with educators to prepare content for competitive exams and schools. I would be happy to help with writing and designing education material for biology. 
+Our question hence is derivative of this difference - is there a difference in the consistency of traits under sexual selection and natural selection? Would we expect traits under sexual selection to be more consistent or traits under natural selection?
+
+Note: Every trait is under multiple levels and forms of selection, here we speak about relative influence.
+
+### Courswork for PhD
+
+1.  Animal Behaviour: Mechanisms and Evolution
+2.  General Biology
+3.  Plant-Animal Interactions
+4.  Quantitative Ecology: Research Design and Inference
+5.  Evolutionary Biology
+6.  Principles of Scientific Thinking \*
+
+Additional courses:
+
+1.  Intelligent Agents
+2.  Mathematics and Statistics for Biologists \*
+3.  Remote Sensing and GIS \*
+
+`*`- In progress

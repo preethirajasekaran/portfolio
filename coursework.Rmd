@@ -1,0 +1,49 @@
+---
+title: "Coursework"
+---
+
+1. 2020 - 2021 (Additional coursework)
+
+|Course|Facilitator|Grade|
+|:------------------------:|:-----------------------:|---------|
+|Process of Scientific Thinking|Prof. Maria Thaker|A+|
+|Principles and Applications of GIS and Remote Sensing|Prof. TV Ramachandra|A|
+|Mathematics and Statistics for Biologists| Prof. Supratim Ray, Prof. K Sekar and Prof. Anand Srivastava|A+|
+
+2. 2019 - 2020 (PhD coursework)
+
+|Course|Facilitator|Grade|
+|:------------------------:|:-----------------------:|---------|
+|Animal Behaviour: Mechanisms and Evolution|Prof. Maria Thaker|B+|
+|General Biology|Prof. Renee Borges|A|
+|Plant-Animal Interactions|Prof. Renee Borges|A|
+|Quantitative Ecology: Research Design and Inference|Prof. Kavita Isvaran|A|
+|Intelligent Agents|Prof. Susheela Devi|B|
+|Evolutionary Biology|Prof. Praveen Karanth and Prof. Kartik Sunagar|B|
+
+3. 2018 - 2019 (IISc - Audited)
+
+|Course|Facilitator|
+|:------------------------:|:-----------------------:|
+|Theoretical Ecology|Dr. Vishwesha Guttal|
+|Advanced Ecological Statistics|Dr. Kavita Isvaran|
+|Quantitative Ecology|Dr. Kavita Isvaran and Dr. Vishwesha Guttal|
+
+3. 2016 - 2018 (Pondicherry University - Coursework)
+
+|Course|Grade|
+|:---------------------------------:|:----------------:|
+|Conservation Biology|A|
+|Remote Sensing and GIS|A+|
+|Evolution|A-|
+|Environmental Informatics and Spatial Modeling|A+|
+|Biodiversity|A+|
+|Forest Botany|A|
+|Animal Ecology|A|
+|Plant Ecology|A+|
+|Ecology of Medicinal Plants|A+|
+|Ornithology|A|
+|Aquatic Ecology|A|
+|Terrestrial Ecology|A+|
+|Population and Community Ecology|A+|
+|Statistics for Ecology and Environmental Sciences|A+|
