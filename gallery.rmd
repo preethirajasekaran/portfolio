@@ -1,0 +1,11 @@
+---
+title: "Gallery"
+---
+
+![At aranya sanctuary, Puducherry](1.jpg){#id1 .class width=50% height=50%}
+
+![The morning fog in Puducherry](2.jpg){#id2 .class width=50% height=50%}
+
+![Collecting data](3.jpg){#id3 .class width=25% height=50%}
+
+![Field times with Keystone Foundation](4.jpg){#id4 .class width=25% height=50%}
