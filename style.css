@@ -9,3 +9,8 @@ body{
 blockquote {
   font-style: italic
 }
+
+.title{
+    display: none;
+}
+

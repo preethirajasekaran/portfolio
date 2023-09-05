@@ -1,3 +1,8 @@
+---
+  title: "Preethi Rajasekaran"
+  css: style.css
+---
+
 ## About me {.tabset .tabset-pills .tabset-fade}
 
 ### In brief
@@ -10,8 +15,8 @@ I am a computer scientist turned behavioural ecologist, interested in understand
 
 My work broadly focuses on behavioural variation among and within individuals in populations of animals. My thesis will have 2 facets to it.
 
-1.  Exploring how selection influences the plasticity of behaviour expression in these colourful lizards called the [South Indian Rock Agama](https://en.wikipedia.org/wiki/Peninsular_rock_agama) (*Psammophillus dorsalis*). This would form chapter 1 of my thesis.
-2.  Meta-analyses linking personality traits and possible factors influencing the maintenance of variation in those traits. The traits in focus are exploration and sociability forming chapters 2 and 3 of my thesis.
+1.  Exploring how selection influences the individual variation in behaviour in these colourful lizards called the [South Indian Rock Agama](https://en.wikipedia.org/wiki/Peninsular_rock_agama) (*Psammophillus dorsalis*). 
+2.  Meta-analyses linking personality traits and possible factors influencing the maintenance of variation in those traits. 
 
 For my complete resume, please reach out to me [preethir\@iisc.ac.in](mailto:preethir@iisc.ac.in){.email}.
 

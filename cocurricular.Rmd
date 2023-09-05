@@ -1,5 +1,6 @@
 ---
 title: "Co-curricular activities"
+css: style.css
 ---
 
 ## Activities {.tabset}
@@ -10,6 +11,7 @@ I have worked with educators to prepare content for competitive exams and school
 
 1. [Sinduja Venkat](https://www.linkedin.com/in/sindujavenkat/)
 2. [Teach for India](https://www.teachforindia.org/)
+3. [EcoRE with Dr. Devica Ranade](https://www.instagram.com/p/Cn3gS7JS48J/)
 
 ### Illustrations
 

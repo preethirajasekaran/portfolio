@@ -1,3 +1,8 @@
+---
+  title: "Honors"
+  css: style.css
+---
+
 ## Curricular takeaways{.tabset .tabset-pills}
 
 ### Awards
