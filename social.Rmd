@@ -3,8 +3,6 @@ title: "Preethi Rajasekaran"
 css: style.css
 ---
 
-## Write to me
-
 LinkedIn : https://www.linkedin.com/in/preethi-r-30468315/
 
 Twitter : https://twitter.com/preethi_random

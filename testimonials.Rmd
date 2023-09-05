@@ -2,7 +2,6 @@
 title: "Preethi Rajasekaran"
 css: style.css
 ---
-## Testimonials
 
 1. Ramana Shankar Yenishetti, Senior Project Manager at Ericsson India Global Services (Reporting Manager)
 
