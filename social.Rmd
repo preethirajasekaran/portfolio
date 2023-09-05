@@ -1,5 +1,5 @@
 ---
-title: "Reach me"
+title: "Preethi Rajasekaran"
 css: style.css
 ---
 

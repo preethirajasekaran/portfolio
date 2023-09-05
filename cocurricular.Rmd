@@ -1,5 +1,5 @@
 ---
-title: "Co-curricular activities"
+title: "Preethi Rajasekaran"
 css: style.css
 ---
 
