@@ -13,12 +13,12 @@
 
 I am a computer scientist turned behavioural ecologist, interested in understanding how behavioural variation arises and can influence decision making in animal conservation regimes. In the fall of 2019 I started my PhD in [Kavita Isvaran's](https://sites.google.com/view/kilab?pli=1) lab at the Indian Institute of Science's [Centre for Ecological Sciences](http://ces.iisc.ac.in/new/).
 
-My work broadly focuses on behavioural variation among and within individuals in populations of animals. My thesis will have 2 facets to it.
+My work broadly focuses on behavioural variation among and within individuals in populations of animals. My thesis has 2 facets to it.
 
 1.  Exploring how selection influences the individual variation in behaviour in these colourful lizards called the [South Indian Rock Agama](https://en.wikipedia.org/wiki/Peninsular_rock_agama) (*Psammophillus dorsalis*). 
-2.  Meta-analyses linking personality traits and possible factors influencing the maintenance of variation in those traits. 
+2.  Synthesise a large-scale dataset of personality traits across vertebrates and possible factors influencing the maintenance of variation in those traits. 
 
-For my complete resume, please reach out to me [preethir\@iisc.ac.in](mailto:preethir@iisc.ac.in){.email}.
+For my complete resume, please reach out to me at [preethir\@iisc.ac.in](mailto:preethir@iisc.ac.in){.email}.
 
 ------------------------------------------------------------------------
 
@@ -26,7 +26,7 @@ My work in supported by the [Prime Minister's Research Fellowship](pmrf.in/) fro
 
 ![](iisc.png){#id1 .class width="12.5%" height="25%"} ![](pmrf.png){#id2 .class width="25%" height="50%"}
 
-### Chapter 1
+### Thesis
 
 <!-- <img src="agama.jpg" alt="Male agama (Credits: Shreekant Deodhar)" style="width:45%; border:10px solid; margin-right: 20px" align="right"> -->
 
