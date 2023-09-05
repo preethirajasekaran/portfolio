@@ -1,5 +1,6 @@
 ---
   title: "Research"
+  css: style.css
 ---
 
 ## Research Experience {.tabset .tabset-pills}

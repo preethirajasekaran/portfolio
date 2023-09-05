@@ -1,6 +1,11 @@
 ---
 title: "Gallery"
+css: style.css
 ---
+
+## Gallery
+
+![First catch of an agama](5.jpg)(#id5 .class)
 
 ![At aranya sanctuary, Puducherry](1.jpg){#id1 .class width=50% height=50%}
 

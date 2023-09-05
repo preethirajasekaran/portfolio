@@ -1,6 +1,9 @@
 ---
   title: "Publications"
+  css: style.css
 ---
+
+## Publications
 
 1. **An Agamid Lizard’s First Day of Life**, September 2023. Published in Resonance journal. Vol.28, No.9, DOI: https://doi.org/10.1007/s12045-023-1672-7
 2. **A Smarter Toll Gate Based on Web of Things**, January 2013. Published in IEEE Xplore and presented at IEEE CONECCT Conference, Bangalore. Co-authors : [Professor Vinob Chander](http://www.ssn.edu.in/?page_id=1658) and [Ragavi Pala Janardhan](https://www.linkedin.com/in/ragavi-pala-janardhan-456b4784/)
