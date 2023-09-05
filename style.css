@@ -7,6 +7,11 @@ footer {
   flex-direction:column; 
 }*/
 
+#main div {
+  -ms-flex: 1; /* IE 10 */
+  flex: 1;
+}
+
 blockquote {
   font-style: italic
 }

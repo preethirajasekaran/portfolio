@@ -3,7 +3,7 @@ title: "Preethi Rajasekaran"
 css: style.css
 ---
 
-![First catch of an agama](5.jpg)(#id5 .class width=50% height=50%)
+![First catch of an agama](5.jpg){#id5 .class width=50% height=50%}
 
 ![At aranya sanctuary, Puducherry](1.jpg){#id1 .class width=50% height=50%}
 
