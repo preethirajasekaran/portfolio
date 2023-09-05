@@ -1,10 +1,11 @@
 footer {
   position: fixed; bottom: 0; width: 100%;
 }
-body{ 
+
+/* body{ 
   display:flex; 
   flex-direction:column; 
-}
+}*/
 
 blockquote {
   font-style: italic
