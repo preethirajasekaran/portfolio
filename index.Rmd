@@ -11,66 +11,31 @@
 
 <img src="photo2.jpg" style="width:25%; border:10px solid; margin-right: 20px" align="right"/>
 
-I am a computer scientist turned behavioural ecologist, interested in understanding how behavioural variation arises and can influence decision making in animal conservation regimes. In the fall of 2019 I started my PhD in [Kavita Isvaran's](https://sites.google.com/view/kilab?pli=1) lab at the Indian Institute of Science's [Centre for Ecological Sciences](http://ces.iisc.ac.in/new/).
-
-My work broadly focuses on behavioural variation among and within individuals in populations of animals. My thesis has 2 facets to it.
-
-1.  Exploring how selection influences the individual variation in behaviour in these colourful lizards called the [South Indian Rock Agama](https://en.wikipedia.org/wiki/Peninsular_rock_agama) (*Psammophillus dorsalis*). 
-2.  Synthesise a large-scale dataset of personality traits across vertebrates and possible factors influencing the maintenance of variation in those traits. 
+I am a computer scientist turned behavioural ecologist, interested in finding patterns and processes influencing behavioural variation. Qunatifying and isolating the factors modulating this variation could play an important role in decision making in animal conservation regimes. 
 
 For my complete resume, please reach out to me at [preethir\@iisc.ac.in](mailto:preethir@iisc.ac.in){.email}.
 
 ------------------------------------------------------------------------
 
-My work in supported by the [Prime Minister's Research Fellowship](pmrf.in/) from [MHRD](mhrd.gov.in/), India and Indian Institute of Science, Bengaluru.
+My work in IISc was supported by the [Prime Minister's Research Fellowship](pmrf.in/) from [MHRD](mhrd.gov.in/), India from 2019 - 2023 and Indian Institute of Science, Bengaluru from 2023 - 2024.
 
-![](iisc.png){#id1 .class width="12.5%" height="25%"} ![](pmrf.png){#id2 .class width="25%" height="50%"}
-
-### Thesis
-
-<!-- <img src="agama.jpg" alt="Male agama (Credits: Shreekant Deodhar)" style="width:45%; border:10px solid; margin-right: 20px" align="right"> -->
-
-```{r, out.width='45%', fig.align='center', fig.cap='Male agama (Credits: Shreekant Deodhar)', echo=FALSE}
-knitr::include_graphics('agama.jpg')
-```
-
-This colourful lizard above is the peninsular rock agama. It exhibits characteristic behaviours similar to that of many agamid lizards. Points of interest to the curious eye, would be its ability to change colours dynamically and the size difference between the sexes. On noticing these lizards for longer, one would see stereotypic behaviours directed towards members of its species - with nuanced differences with respect to the sex and age of the audience.
-
-These stereotypic behaviours, on study have been proven to have levels of consistency at the individual level. Of the five personality (a measure of this consistency) axes,
-
-1.  Activity
-2.  Aggression
-3.  Exploration-Avoidance
-4.  Boldness-Shyness
-5.  Sociability
-
-work has been done on *2* and *4*. The contrast between these 2 traits/behaviours is striking and forms the crux of our question. Boldness (measured using the proxy of Flight Initiation Distance/FID), is predominantly under natural selection i.e. it affects the survival of the organism. Aggression (measured using the proxy of body movements and encounters), are predominantly under sexual selection, as they are expressed in the context of mate choice and male-male competition - both of which contribute indirectly to the mates you acquire and the viability of your offspring.
-
-Our question hence is derivative of this difference - is there a difference in the consistency of traits under sexual selection and natural selection? Would we expect traits under sexual selection to be more consistent or traits under natural selection?
-
-Note: Every trait is under multiple levels and forms of selection, here we speak about relative influence.
+<!-- ![](iisc.png){#id1 .class width="12.5%" height="25%"} ![](pmrf.png){#id2 .class width="25%" height="50%"} -->
 
 ### Academic Background
 
-I did a B.Tech IT (Bachelor's of Technology in Information Technology) at [SSN College of Engineering](https://www.ssn.edu.in/college-of-engineering/information-technology-department-ssn-institutions/) in Chennai.
+I did my Bachelor's in Technology specialising in Information Technology at [SSN College of Engineering](https://www.ssn.edu.in/college-of-engineering/information-technology-department-ssn-institutions/) in Chennai, Tamilnadu, India.
 
 Post that, I worked with [Zoho Corporation](https://www.zoho.com/) and [Ericsson India](https://www.ericsson.com/en/about-us/company-facts/ericsson-worldwide/india) for 2 years. I dabbled and spent time teaching and volunteering at [Teach for India](https://www.teachforindia.org), [Bhoomi College](https://bhoomicollege.org/fellowship-programme/fellowship-programme-sustainable-living) and [Ainthinai of Chennai Trekking Club](http://chennaitrekkers.org/activities/ainthinai/).
 
 The myriad of experiences led me to pursue a Master's in Ecology and Environmental Sciences at [Pondicherry University](https://www.pondiuni.edu.in/department/department-of-ecology-and-environmental-sciences/).
 
-### PhD Courswork
+In the fall of 2019 I started my PhD in [Kavita Isvaran's](https://sites.google.com/view/kilab?pli=1) lab at the Indian Institute of Science's [Centre for Ecological Sciences](http://ces.iisc.ac.in/new/). I wrapped up my work as a MS thesis titled "**Selection Pressures Influence Variation in
+Personality Traits in a Wild Agamid Lizard**". 
 
-1.  Animal Behaviour: Mechanisms and Evolution
-2.  General Biology
-3.  Plant-Animal Interactions
-4.  Quantitative Ecology: Research Design and Inference
-5.  Evolutionary Biology
-6.  Principles of Scientific Thinking
+My work broadly focused on behavioural variation among- and within- individuals in populations of animals.
 
-Additional courses:
+1.  Exploring how selection pressures influence the individual variation in behaviour in these colourful lizards called the [South Indian Rock Agama](https://en.wikipedia.org/wiki/Peninsular_rock_agama) (*Psammophillus dorsalis*). 
+2.  Synthesise a large-scale dataset of personality traits across vertebrates and possible factors influencing the maintenance of variation in those traits. (In Progress)
 
-1.  Intelligent Agents
-2.  Mathematics and Statistics for Biologists
-3.  Remote Sensing and GIS
 
 ##  {.unnumbered}

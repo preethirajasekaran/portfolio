@@ -3,7 +3,7 @@ title: "Preethi Rajasekaran"
 css: style.css
 ---
 
-## Activities {.tabset}
+## Activities {.tabset .tabset-pills}
 
 ### Academic Content Writing
 
@@ -17,6 +17,4 @@ I have worked with educators to prepare content for competitive exams and school
 
 ![Smooth-coated otter](i4.jpg){#id4 .class width=25% height=50%} 
 ![Himalayan Woodpecker](i1.jpg){#id0 .class width=25% height=50%}
-
-
 ![Tom and Jerry](i2.jpg){#id2 .class width=25% height=50%} 

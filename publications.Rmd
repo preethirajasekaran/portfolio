@@ -3,5 +3,15 @@
   css: style.css
 ---
 
-1. **An Agamid Lizard’s First Day of Life**, September 2023. Published in Resonance journal. Vol.28, No.9, DOI: https://doi.org/10.1007/s12045-023-1672-7
+## Publications{.tabset .tabset-pills}
+
+### In Press
+
+1. **An Agamid Lizard's First Day of Life**, September 2023. Published in Resonance journal. Vol.28, No.9, pp 1347-1357 https://www.ias.ac.in/article/fulltext/reso/028/09/1347-1357
 2. **A Smarter Toll Gate Based on Web of Things**, January 2013. Published in IEEE Xplore and presented at IEEE CONECCT Conference, Bangalore. Co-authors : [Professor Vinob Chander](http://www.ssn.edu.in/?page_id=1658) and [Ragavi Pala Janardhan](https://www.linkedin.com/in/ragavi-pala-janardhan-456b4784/)
+
+### In Prep
+
+1. **Selection Pressures Influence Variation in Personality Traits in a Wild Agamid Lizard.** Co-authors: Dr. Kavita Isvaran and Dr. Maria Thaker.
+
+2. **The stability and state-dependence of personality in the wild.** Co-authors: Dr. Rachana Bhave, Dr. Shreekant Deodhar, Dr. Kavita Isvaran.
