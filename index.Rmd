@@ -11,13 +11,13 @@
 
 <img src="photo2.jpg" style="width:25%; border:10px solid; margin-right: 20px" align="right"/>
 
-I am a computer scientist turned behavioural ecologist, interested in finding patterns and processes influencing behavioural variation. Qunatifying and isolating the factors modulating this variation could play an important role in decision making in animal conservation regimes. 
+I am a computer scientist turned behavioural ecologist, interested in finding patterns and processes influencing behavioural variation. I am interested in quantifying and isolating the factors modulating this variation using advanced statistical methods and intuitive data visualisation.
 
-For my complete resume, please reach out to me at [preethir\@iisc.ac.in](mailto:preethir@iisc.ac.in){.email}.
+> I am looking for positions currently in the USA.
+
+For my complete resume, please reach out to me at [preethi.rajasekaran\@gmail.com](mailto:preethi.rajasekaran@gmail.com){.email}.
 
 ------------------------------------------------------------------------
-
-My work in IISc was supported by the [Prime Minister's Research Fellowship](pmrf.in/) from [MHRD](mhrd.gov.in/), India from 2019 - 2023 and Indian Institute of Science, Bengaluru from 2023 - 2024.
 
 <!-- ![](iisc.png){#id1 .class width="12.5%" height="25%"} ![](pmrf.png){#id2 .class width="25%" height="50%"} -->
 
@@ -29,13 +29,11 @@ Post that, I worked with [Zoho Corporation](https://www.zoho.com/) and [Ericsson
 
 The myriad of experiences led me to pursue a Master's in Ecology and Environmental Sciences at [Pondicherry University](https://www.pondiuni.edu.in/department/department-of-ecology-and-environmental-sciences/).
 
-In the fall of 2019 I started my PhD in [Kavita Isvaran's](https://sites.google.com/view/kilab?pli=1) lab at the Indian Institute of Science's [Centre for Ecological Sciences](http://ces.iisc.ac.in/new/). I wrapped up my work as a MS thesis titled "**Selection Pressures Influence Variation in
-Personality Traits in a Wild Agamid Lizard**". 
+In the fall of 2019 I started my PhD in [Kavita Isvaran's](https://sites.google.com/view/kilab?pli=1) lab at the Indian Institute of Science's [Centre for Ecological Sciences](http://ces.iisc.ac.in/new/). My work in IISc was supported by the [Prime Minister's Research Fellowship](pmrf.in/) from [MHRD](mhrd.gov.in/), India from 2019 - 2023 and Indian Institute of Science, Bengaluru from 2023 - 2024. I wrapped up my work as a MS thesis titled "**Selection Pressures Influence Variation in Personality Traits in a Wild Agamid Lizard**".
 
 My work broadly focused on behavioural variation among- and within- individuals in populations of animals.
 
-1.  Exploring how selection pressures influence the individual variation in behaviour in these colourful lizards called the [South Indian Rock Agama](https://en.wikipedia.org/wiki/Peninsular_rock_agama) (*Psammophillus dorsalis*). 
+1.  Exploring how selection pressures influence the individual variation in behaviour in these colourful lizards called the [South Indian Rock Agama](https://en.wikipedia.org/wiki/Peninsular_rock_agama) (*Psammophillus dorsalis*).
 2.  Synthesise a large-scale dataset of personality traits across vertebrates and possible factors influencing the maintenance of variation in those traits. (In Progress)
-
 
 ##  {.unnumbered}
